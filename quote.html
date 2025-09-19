@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Quote - Precision Industrial Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Precision Industrial</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="quote.html" class="nav-link quote-btn active">Request Quote</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Request a Quote</h1>
+            <p>Get a personalized quote for your industrial project needs</p>
+        </div>
+    </section>
+
+    <!-- Quote Process -->
+    <section class="quote-process">
+        <div class="container">
+            <h2>Our Quote Process</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Submit Details</h3>
+                    <p>Fill out our detailed quote form with your project specifications</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Review & Analysis</h3>
+                    <p>Our team reviews your requirements and analyzes the project scope</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Quote Delivery</h3>
+                    <p>Receive a detailed quote within 24-48 hours of submission</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-form-section">
+        <div class="container">
+            <div class="quote-form-container">
+                <div class="form-header">
+                    <h2>Project Quote Request</h2>
+                    <p>Please provide detailed information about your project to receive an accurate quote.</p>
+                </div>
+
+                <form class="quote-form" id="quoteForm">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Contact Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            <div class="form-group">
+                                <label for="title">Job Title</label>
+                                <input type="text" id="title" name="title">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-project-diagram"></i> Project Details</h3>
+                        
+                        <div class="form-group">
+                            <label for="serviceType">Service Type *</label>
+                            <select id="serviceType" name="serviceType" required>
+                                <option value="">Select a service</option>
+                                <option value="manufacturing">Precision Manufacturing</option>
+                                <option value="maintenance">Industrial Maintenance</option>
+                                <option value="automation">Automation Solutions</option>
+                                <option value="fabrication">Custom Fabrication</option>
+                                <option value="quality">Quality Assurance</option>
+                                <option value="multiple">Multiple Services</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projectDescription">Project Description *</label>
+                            <textarea id="projectDescription" name="projectDescription" rows="4" required placeholder="Please describe your project in detail, including materials, specifications, quantities, and any special requirements..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="quantity">Quantity/Volume</label>
+                                <input type="text" id="quantity" name="quantity" placeholder="e.g., 100 pieces, 50 units">
+                            </div>
+                            <div class="form-group">
+                                <label for="timeline">Desired Timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">Select timeline</option>
+                                    <option value="asap">ASAP</option>
+                                    <option value="1-2weeks">1-2 weeks</option>
+                                    <option value="1month">1 month</option>
+                                    <option value="2-3months">2-3 months</option>
+                                    <option value="3+months">3+ months</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Estimated Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k-100k">$50,000 - $100,000</option>
+                                <option value="over-100k">Over $100,000</option>
+                                <option value="tbd">To be determined</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Technical Specifications -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-cogs"></i> Technical Specifications</h3>
+                        
+                        <div class="form-group">
+                            <label for="materials">Materials Required</label>
+                            <input type="text" id="materials" name="materials" placeholder="e.g., Steel, Aluminum, Plastic, etc.">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tolerances">Tolerances</label>
+                                <input type="text" id="tolerances" name="tolerances" placeholder="e.g., ±0.001">
+                            </div>
+                            <div class="form-group">
+                                <label for="finish">Surface Finish</label>
+                                <input type="text" id="finish" name="finish" placeholder="e.g., Anodized, Painted, etc.">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="certifications">Required Certifications</label>
+                            <select id="certifications" name="certifications">
+                                <option value="">Select if applicable</option>
+                                <option value="none">None required</option>
+                                <option value="iso9001">ISO 9001</option>
+                                <option value="as9100">AS9100</option>
+                                <option value="itaf">ITAR</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="drawings">Do you have drawings/specifications?</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="drawings" value="yes">
+                                    <span>Yes, I have drawings</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drawings" value="no">
+                                    <span>No, I need design assistance</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="drawings" value="partial">
+                                    <span>Partial, need some design work</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-info-circle"></i> Additional Information</h3>
+                        
+                        <div class="form-group">
+                            <label for="additionalInfo">Any additional information or special requirements?</label>
+                            <textarea id="additionalInfo" name="additionalInfo" rows="3" placeholder="Please provide any additional details that might be relevant to your quote request..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="rushJob" name="rushJob">
+                            <label for="rushJob">This is a rush job requiring expedited processing</label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="prototype" name="prototype">
+                            <label for="prototype">This is for prototype development</label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="ongoing" name="ongoing">
+                            <label for="ongoing">This could lead to ongoing production work</label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to our newsletter for industry updates</label>
+                        </div>
+                    </div>
+
+                    <!-- File Upload -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-paperclip"></i> Attachments</h3>
+                        
+                        <div class="form-group">
+                            <label for="files">Upload Drawings or Specifications (Optional)</label>
+                            <input type="file" id="files" name="files" multiple accept=".pdf,.dwg,.step,.stp,.jpg,.png,.doc,.docx">
+                            <small>Accepted formats: PDF, DWG, STEP, JPG, PNG, DOC, DOCX (Max 10MB each)</small>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Quote Request
+                        </button>
+                        <p class="form-note">We'll respond within 24-48 hours with a detailed quote and next steps.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Precision Industrial?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Fast Response</h4>
+                    <p>Get quotes within 24-48 hours of submission</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h4>Competitive Pricing</h4>
+                    <p>Fair and transparent pricing with no hidden costs</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Quality Guarantee</h4>
+                    <p>ISO certified processes ensuring highest quality</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Partnership Approach</h4>
+                    <p>We work with you as a trusted manufacturing partner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Precision Industrial</h3>
+                    <p>Leading provider of industrial solutions with a commitment to excellence and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@precisionindustrial.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Industrial Blvd, Manufacturing City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Precision Industrial Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
